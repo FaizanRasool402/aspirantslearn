@@ -1,0 +1,13 @@
+{
+  "name": "aspirant-academy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aspirant Academy website. Root scripts for one-server deploy (Hostinger): installs server + client, builds the client, starts the server.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "cd server && npm install --omit=optional && cd ../client && npm install --include=dev && npm run build",
+    "start": "cd server && node src/index.js"
+  }
+}

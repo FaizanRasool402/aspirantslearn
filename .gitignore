@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+
+# secrets (set these in Hostinger's environment variables instead)
+.env
+.env.*
+!.env.example
+
+# local database (dev only) and its backups
+.localdb*/
+
+# uploaded PDFs (live data, never in git)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# build output (made on the server by "npm run build")
+client/dist/
+
+# misc
+*.log
+.DS_Store
