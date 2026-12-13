@@ -13,8 +13,8 @@ node_modules/
 server/uploads/*
 !server/uploads/.gitkeep
 
-# build output (made on the server by "npm run build")
-client/dist/
+# client/dist IS committed: Hostinger does not run a build step.
+# After changing client code: npm run build, then commit client/dist.
 
 # misc
 *.log
