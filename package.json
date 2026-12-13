@@ -9,6 +9,7 @@
   "main": "server.js",
   "scripts": {
     "build": "cd server && npm install --omit=optional && cd ../client && npm install --include=dev && npm run build",
+    "postinstall": "npm run build",
     "start": "node server.js"
   }
 }
