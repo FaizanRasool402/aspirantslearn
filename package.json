@@ -6,8 +6,9 @@
   "engines": {
     "node": ">=20"
   },
+  "main": "server.js",
   "scripts": {
     "build": "cd server && npm install --omit=optional && cd ../client && npm install --include=dev && npm run build",
-    "start": "cd server && node src/index.js"
+    "start": "node server.js"
   }
 }
